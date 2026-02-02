@@ -1,0 +1,2 @@
+# mineserver
+podres server
